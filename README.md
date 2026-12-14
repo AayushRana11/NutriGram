@@ -74,6 +74,6 @@ Set environment variables in Netlify dashboard before deploying.
 
 ## 👨‍💻 Author
 
-Aakash
+Aayush
 
 ---
